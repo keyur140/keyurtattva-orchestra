@@ -16,7 +16,7 @@ The source code is licensed separately under the MIT licence (see `LICENSE`).
 artist KeyurTattva (KEYUR SHAILESHKUMAR PATEL) under **CC BY-NC 4.0**
 (https://creativecommons.org/licenses/by-nc/4.0/): free for non-commercial use with the
 credit "Music by KeyurTattva (KEYUR SHAILESHKUMAR PATEL)". Commercial use needs a separate
-licence from the author (contact via https://orcid.org/0009-0008-5261-043X). Each output
+licence from the author (contact: kp26.research.lab@gmail.com). Each output
 folder contains an `OUTPUT_LICENSE.md` with these terms.
 
 Third-party AI models used by the code (MusicGen, Stable Audio Open, CLAP, Qwen2-Audio,

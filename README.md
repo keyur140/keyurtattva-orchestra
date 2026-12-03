@@ -1,3 +1,8 @@
+<p align="center">
+  <strong>An official project of KP26 Research Lab</strong><br>
+  <sub>Independent AI and music research · London, UK</sub>
+</p>
+
 # Orchestral Input Pipeline
 
 **Structured prompt conditioning for full-ensemble AI music generation**: an open,
@@ -5,8 +10,9 @@ fully computational, preregistered study package.
 
 **Author:** KEYUR SHAILESHKUMAR PATEL · ORCID [0009-0008-5261-043X](https://orcid.org/0009-0008-5261-043X)
 **Affiliations:** (1) MSc Artificial Intelligence student, Department of Computer Science,
-Brunel University London, UK; (2) Independent researcher.
+Brunel University London, UK; (2) KP26 Research Lab (independent), London, UK.
 *Conducted independently; not an official Brunel University London project.*
+**Contact:** kp26.research.lab@gmail.com
 
 Code: MIT licence (`LICENSE`), Copyright (c) 2026 KEYUR SHAILESHKUMAR PATEL. Documents and benchmark: CC BY 4.0 (`LICENSE-DOCS.md`).
 
@@ -310,8 +316,8 @@ Use the "Cite this repository" button on GitHub (from `CITATION.cff`), or:
 
 > PATEL, KEYUR SHAILESHKUMAR (2026). *Orchestral Input Pipeline: Structured Prompt
 > Conditioning for Full-Ensemble AI Music Generation* (Version 0.1.0) [Computer software].
-> ORCID https://orcid.org/0009-0008-5261-043X. Conducted independently; not an official
-> Brunel University London project.
+> KP26 Research Lab. ORCID https://orcid.org/0009-0008-5261-043X. Conducted independently;
+> not an official Brunel University London project.
 
 ```bibtex
 @software{patel_2026_orchestral_input_pipeline,
@@ -319,6 +325,7 @@ Use the "Cite this repository" button on GitHub (from `CITATION.cff`), or:
   title   = {Orchestral Input Pipeline: Structured Prompt Conditioning for Full-Ensemble AI Music Generation},
   year    = {2026},
   version = {0.1.0},
+  organization = {KP26 Research Lab},
   note    = {ORCID 0009-0008-5261-043X. Conducted independently; not an official Brunel University London project.}
 }
 ```

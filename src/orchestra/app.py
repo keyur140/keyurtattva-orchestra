@@ -2,7 +2,8 @@
 # Author: KEYUR SHAILESHKUMAR PATEL
 # ORCID: https://orcid.org/0009-0008-5261-043X
 # Affiliations: (1) MSc Artificial Intelligence student, Department of Computer Science,
-#   Brunel University London, UK; (2) Independent researcher.
+#   Brunel University London, UK; (2) KP26 Research Lab (independent), London, UK.
+# Contact: kp26.research.lab@gmail.com
 # Conducted independently; not an official Brunel University London project.
 # Copyright (c) 2026 KEYUR SHAILESHKUMAR PATEL
 # Licence: MIT (see LICENSE)
@@ -761,7 +762,7 @@ def build(root: Path):
         with gr.Tab("About and cite"):
             gr.Markdown(f"""### {PROJECT_TITLE}
 **Author:** {AUTHOR['name']} · ORCID [{AUTHOR['orcid'].rsplit('/', 1)[-1]}]({AUTHOR['orcid']})
-**Affiliations:** (1) MSc Artificial Intelligence student, Department of Computer Science, Brunel University London, UK; (2) Independent researcher.
+**Affiliations:** (1) MSc Artificial Intelligence student, Department of Computer Science, Brunel University London, UK; (2) KP26 Research Lab (independent), London, UK. Contact: {AUTHOR['contact']}
 *{AUTHOR['note']}*
 
 **Licences:** code MIT · documents and benchmark CC BY 4.0 · generated music {r.get('licence')} with credit "{r.get('credit_line')}".
