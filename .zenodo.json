@@ -1,0 +1,34 @@
+{
+  "title": "Orchestral Input Pipeline: Structured Prompt Conditioning for Full-Ensemble AI Music Generation",
+  "upload_type": "software",
+  "description": "An open, fully computational pipeline and benchmark for full-ensemble AI music generation. It turns free-text requests into score-like specifications (orchestration, dynamics, form, cultural style), compiles them into prompts or MIDI scores, and evaluates plain, expert and pipeline conditions with automatic metrics and an open AI audio judge, with SHA-256 provenance and preregistered statistics. Licence: code MIT; documents and data outputs CC BY 4.0 where stated in the repository. A KP26 Research Lab project. KP26 Research Lab is the author's personal research name (independent; not a registered company). Conducted independently; not an official Brunel University London project. Use of AI assistance: an AI assistant (Claude, by Anthropic) helped write and test the code and draft documents under the author's direction; the research ideas, design and every key decision are the author's, who takes full responsibility for the work.",
+  "creators": [
+    {
+      "name": "PATEL, KEYUR SHAILESHKUMAR",
+      "orcid": "0009-0008-5261-043X",
+      "affiliation": "KP26 Research Lab (independent); MSc Artificial Intelligence student, Department of Computer Science, Brunel University London, UK"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "AI music generation",
+    "orchestration",
+    "prompt engineering",
+    "text-to-audio",
+    "reproducibility",
+    "open science"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.17605/OSF.IO/AMBGF",
+      "relation": "isDocumentedBy",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://github.com/keyur140/keyurtattva-orchestra",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ],
+  "access_right": "open"
+}
