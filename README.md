@@ -14,6 +14,8 @@ Brunel University London, UK; (2) KP26 Research Lab (independent), London, UK.
 *Conducted independently; not an official Brunel University London project.*
 **Contact:** kp26.research.lab@gmail.com
 
+**Reproduce or verify:** see [`REPRODUCE.md`](REPRODUCE.md) (exact commands, model revisions, frozen seeds). Licences and credit: [`NOTICE.md`](NOTICE.md).
+
 Code: MIT licence (`LICENSE`), Copyright (c) 2026 KEYUR SHAILESHKUMAR PATEL. Documents and benchmark: CC BY 4.0 (`LICENSE-DOCS.md`).
 
 **AI assistance statement:** This project was developed by KEYUR SHAILESHKUMAR PATEL with the help of an AI assistant (Claude, by Anthropic) for drafting text, writing and testing code, and literature search. All research decisions, the study design and the final content were chosen and approved by the author, who takes full responsibility for the work.
