@@ -1,4 +1,8 @@
 <p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6C5CE7,50:0072B2,100:00B894&height=150&section=header&text=KeyurTattva%20Orchestra&fontColor=ffffff&fontSize=46&desc=Structured%20prompt%20conditioning%20for%20full-ensemble%20AI%20music&descSize=15&descAlignY=72" alt="KeyurTattva Orchestra" width="100%"/>
+</p>
+
+<p align="center">
   <strong>An official project of KP26 Research Lab</strong><br>
   <sub>Independent AI and music research · London, UK</sub>
 </p>
@@ -9,6 +13,21 @@
 [![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/keyur140/keyurtattva-orchestra/badge)](https://scorecard.dev/viewer/?uri=github.com/keyur140/keyurtattva-orchestra)
 [![tests](https://github.com/keyur140/keyurtattva-orchestra/actions/workflows/tests.yml/badge.svg)](https://github.com/keyur140/keyurtattva-orchestra/actions/workflows/tests.yml)
 [![OSF preregistration](https://img.shields.io/badge/OSF%20preregistration-10.17605%2FOSF.IO%2FAMBGF-0072B2)](https://doi.org/10.17605/OSF.IO/AMBGF)
+
+<p align="center">
+  <img src="https://img.shields.io/badge/pieces%20generated-1%2C152%20(0%20failed)-6a4ce2?style=for-the-badge" alt="1,152 pieces, 0 failed"/>
+  <img src="https://img.shields.io/badge/requests-48%20orchestral-257de0?style=for-the-badge" alt="48 requests"/>
+  <img src="https://img.shields.io/badge/generators-3-f47230?style=for-the-badge" alt="3 generators"/>
+  <img src="https://img.shields.io/badge/confirmatory%20tests-12%20preregistered-00b894?style=for-the-badge" alt="12 confirmatory tests"/>
+  <img src="https://img.shields.io/badge/human%20participants-none-ee7fac?style=for-the-badge" alt="No human participants"/>
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/python-3.10%2B-3776AB?logo=python&logoColor=white" alt="Python 3.10+"/>
+  <img src="https://img.shields.io/badge/code-MIT-f2a600" alt="Code MIT"/>
+  <img src="https://img.shields.io/badge/docs-CC%20BY%204.0-008a17" alt="Docs CC BY 4.0"/>
+  <img src="https://img.shields.io/badge/music-CC%20BY--NC%204.0-666666" alt="Music CC BY-NC 4.0"/>
+  <a href="https://orcid.org/0009-0008-5261-043X"><img src="https://img.shields.io/badge/ORCID-0009--0008--5261--043X-A6CE39?logo=orcid&logoColor=white" alt="ORCID"/></a>
+</p>
 
 **Structured prompt conditioning for full-ensemble AI music generation**: an open,
 fully computational, preregistered study package.
@@ -43,9 +62,42 @@ generates and measures the music:
 5. **Evaluation and feedback** measures every piece automatically and, in song mode,
    improves it over several versions.
 
+```mermaid
+flowchart LR
+    U["🗣️ Your request<br/>in plain words"] --> I["🔎 Intent parser<br/>ensemble, mood, key, form"]
+    I --> O["🎻 Orchestrator<br/>roles, registers, balance"]
+    O --> C["🎼 Conductor layer<br/>sections, dynamics pp to fff"]
+    C --> P["✍️ Prompt compiler"]
+    C --> M["🎹 MIDI route<br/>writes the score"]
+    P --> G["🎧 MusicGen ·<br/>Stable Audio Open"]
+    G --> E["📏 Evaluation<br/>+ feedback"]
+    M --> E
+    E -. "song mode: better versions" .-> C
+    style U fill:#e8f1fc,stroke:#257de0
+    style E fill:#e6f7f2,stroke:#00b894
+    style C fill:#f0ecfc,stroke:#6a4ce2
+```
+
 The full study compares three conditions (plain request, expert prompt, pipeline) on 48
 orchestral requests with MusicGen, Stable Audio Open and the MIDI route. It uses automatic
 metrics and an open AI audio judge, with no human participants.
+
+## 📊 Results of the registered full run
+
+The preregistered run ([OSF AMBGF](https://doi.org/10.17605/OSF.IO/AMBGF)) made **1,152 pieces with 0 failures** on 30 to 31 October 2026. Full report: [`results/STUDY_RESULTS.md`](results/STUDY_RESULTS.md) and [`report.md`](results/20261030-223515_full_7a8b2b82/report.md).
+
+- **MIDI route:** the score-like plan won 3 of 4 confirmatory tests: prompt adherence (r = 0.96), dynamics accuracy (r = 1.00) and structure (r = 0.77), all significant after Holm correction. Section clarity did not differ significantly.
+- **MusicGen and Stable Audio Open:** prompt adherence was slightly **lower** with the pipeline (r = -0.51 for both, significant). Section clarity, dynamics and structure did not change significantly.
+- **Closeness to real recordings (FAD):** the pipeline condition had the lowest distance for every generator.
+- **Intent parser:** perfect on the 48 study requests (optimistic, because the rules were written with them); on 15 held-out requests, mean family F1 0.703 and form correct 12 of 15.
+
+<p align="center">
+  <img src="docs/figures/confirmatory_effects.png" alt="Effect sizes for the 12 preregistered tests: large significant gains for the MIDI route on prompt adherence, dynamics and structure; small significant drops in prompt adherence for MusicGen and Stable Audio Open; other tests not significant" width="90%"/>
+</p>
+<p align="center">
+  <img src="docs/figures/fad.png" alt="Frechet Audio Distance by generator and condition: the pipeline condition is lowest for the MIDI route (0.023 vs 0.098), MusicGen (0.027) and Stable Audio Open (0.011)" width="90%"/>
+</p>
+<p align="center"><sub>All measures are automatic proxies; no human listeners took part. Figures: <code>python docs/make_readme_figures.py</code>, read from the run's own tables.</sub></p>
 
 ## Quick start
 
