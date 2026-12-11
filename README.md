@@ -5,6 +5,11 @@
 
 # Orchestral Input Pipeline
 
+[![Zenodo DOI](https://zenodo.org/badge/1440647022.svg)](https://zenodo.org/badge/latestdoi/1440647022)
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/keyur140/keyurtattva-orchestra/badge)](https://scorecard.dev/viewer/?uri=github.com/keyur140/keyurtattva-orchestra)
+[![tests](https://github.com/keyur140/keyurtattva-orchestra/actions/workflows/tests.yml/badge.svg)](https://github.com/keyur140/keyurtattva-orchestra/actions/workflows/tests.yml)
+[![OSF preregistration](https://img.shields.io/badge/OSF%20preregistration-10.17605%2FOSF.IO%2FAMBGF-0072B2)](https://doi.org/10.17605/OSF.IO/AMBGF)
+
 **Structured prompt conditioning for full-ensemble AI music generation**: an open,
 fully computational, preregistered study package.
 
@@ -332,7 +337,7 @@ Use the "Cite this repository" button on GitHub (from `CITATION.cff`), or:
 }
 ```
 
-Add the Zenodo DOI here once you archive a release.
+Software archive (Zenodo, latest version DOI): https://zenodo.org/badge/latestdoi/1440647022
 
 ## Folder map
 
