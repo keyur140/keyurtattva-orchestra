@@ -375,7 +375,7 @@ Use the "Cite this repository" button on GitHub (from `CITATION.cff`), or:
 
 > PATEL, KEYUR SHAILESHKUMAR (2026). *Orchestral Input Pipeline: Structured Prompt
 > Conditioning for Full-Ensemble AI Music Generation* (Version 0.1.0) [Computer software].
-> KP26 Research Lab. ORCID https://orcid.org/0009-0008-5261-043X. Conducted independently;
+> KP26 Research Lab. Zenodo. https://doi.org/10.5281/zenodo.25083189. ORCID https://orcid.org/0009-0008-5261-043X. Conducted independently;
 > not an official Brunel University London project.
 
 ```bibtex
@@ -384,12 +384,14 @@ Use the "Cite this repository" button on GitHub (from `CITATION.cff`), or:
   title   = {Orchestral Input Pipeline: Structured Prompt Conditioning for Full-Ensemble AI Music Generation},
   year    = {2026},
   version = {0.1.0},
+  doi     = {10.5281/zenodo.25083189},
+  url     = {https://doi.org/10.5281/zenodo.25083189},
   organization = {KP26 Research Lab},
   note    = {ORCID 0009-0008-5261-043X. Conducted independently; not an official Brunel University London project.}
 }
 ```
 
-Software archive (Zenodo, latest version DOI): https://zenodo.org/badge/latestdoi/1440647022
+Software archive (Zenodo): version 0.1.0 is [10.5281/zenodo.25083189](https://doi.org/10.5281/zenodo.25083189); the latest version is always at https://zenodo.org/badge/latestdoi/1440647022
 
 ## Folder map
 

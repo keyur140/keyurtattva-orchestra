@@ -22,6 +22,14 @@ abstract: >-
   testing code, and literature search. All research decisions, the study design and the
   final content were chosen and approved by the author, who takes full responsibility
   for the work.
+doi: "10.5281/zenodo.25083189"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25083189"
+    description: "Zenodo archive of release v0.1.0"
+  - type: doi
+    value: "10.17605/OSF.IO/AMBGF"
+    description: "OSF preregistration"
 keywords:
   - AI music generation
   - orchestration

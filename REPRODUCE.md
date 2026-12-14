@@ -5,6 +5,7 @@
 **Affiliations:** (1) MSc Artificial Intelligence student, Department of Computer Science, Brunel University London, UK; (2) KP26 Research Lab (independent), London, UK.
 *Conducted independently; not an official Brunel University London project.*
 **Preregistration:** https://doi.org/10.17605/OSF.IO/AMBGF
+**Archived release (Zenodo):** https://doi.org/10.5281/zenodo.25083189
 
 This file gives everything you need to check or repeat the registered run without contacting the author.
 
