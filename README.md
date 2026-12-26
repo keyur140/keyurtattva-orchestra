@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/keyur140/keyur140/main/assets/kp26-banner.png" alt="KP26 Research Lab — Keyur Patel" width="720"></p> <p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:6C5CE7,50:0072B2,100:00B894&height=150&section=header&text=KeyurTattva%20Orchestra&fontColor=ffffff&fontSize=46&desc=Structured%20prompt%20conditioning%20for%20full-ensemble%20AI%20music&descSize=15&descAlignY=72" alt="KeyurTattva Orchestra" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6C5CE7,50:0072B2,100:00B894&height=150&section=header&text=KeyurTattva%20Orchestra&fontColor=ffffff&fontSize=46&desc=Structured%20prompt%20conditioning%20for%20full-ensemble%20AI%20music&descSize=15&descAlignY=72" alt="KeyurTattva Orchestra" width="100%"/>
 </p>
 
 <p align="center">
